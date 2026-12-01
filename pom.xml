@@ -20,7 +20,7 @@
         <dependency>
             <groupId>org.primefaces</groupId>
             <artifactId>primefaces</artifactId>
-            <version>15.0.19</version>
+            <version>15.0.20</version>
             <classifier>jakarta</classifier>
         </dependency>
         <!-- JPA -->
