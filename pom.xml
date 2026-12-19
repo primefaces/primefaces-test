@@ -11,7 +11,7 @@
         <maven.compiler.release>11</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <jetty.port>8080</jetty.port>
-        <jetty.version>12.1.15</jetty.version>
+        <jetty.version>12.1.16</jetty.version>
         <lombok.version>1.18.48</lombok.version>
     </properties>
     <dependencies>
@@ -172,7 +172,7 @@
                 <dependency>
                     <groupId>org.glassfish</groupId>
                     <artifactId>jakarta.faces</artifactId>
-                    <version>4.1.23</version>
+                    <version>4.0.32</version>
                 </dependency>
             </dependencies>
         </profile>
