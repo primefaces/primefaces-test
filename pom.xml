@@ -13,7 +13,7 @@
         <hibernate.version>7.4.17.Final</hibernate.version>
         <hsqldb.version>2.7.4</hsqldb.version>
         <lombok.version>1.18.48</lombok.version>
-        <jetty.version>12.1.15</jetty.version>
+        <jetty.version>12.1.16</jetty.version>
         <jetty.port>8080</jetty.port>
     </properties>
     <dependencies>
@@ -177,7 +177,7 @@
                 <dependency>
                     <groupId>org.glassfish</groupId>
                     <artifactId>jakarta.faces</artifactId>
-                    <version>4.1.23</version>
+                    <version>4.0.32</version>
                 </dependency>
             </dependencies>
         </profile>
